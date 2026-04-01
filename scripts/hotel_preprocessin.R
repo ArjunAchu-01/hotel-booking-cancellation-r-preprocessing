@@ -226,4 +226,3 @@ feature_summary <- data.frame(
 
 write.csv(feature_summary, "outputs/feature_summary.csv", row.names = FALSE)
 
-cat("All done. Check the outputs/ folder for CSVs and plots.\n")
